@@ -1,1 +1,1 @@
-- [step1](https://github.com/next-step/java-lotto/pull/2416)
+- [step1 - 문자열 계산기](https://github.com/next-step/java-lotto/pull/2416)
