@@ -1,3 +1,4 @@
 - [step1 - 문자열 계산기](https://github.com/next-step/java-lotto/pull/2416)
 - [step2 - 로또(자동)](https://github.com/next-step/java-lotto/pull/2434)
 - [step3 - 로또(2등)](https://github.com/next-step/java-lotto/pull/2485)
+- [step4 - 로또(수동)](https://github.com/next-step/java-lotto/pull/2488)
